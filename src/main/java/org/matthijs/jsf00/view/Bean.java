@@ -28,7 +28,7 @@ public class Bean {
     private List<String> availableItems;
     @PostConstruct
     public void init() {
-        availableItems = Arrays.asList("one", "two", "three");
+        availableItems = Arrays.asList("eins", "zwei", "jaaah");
     }
 
     public Part getFile() {
