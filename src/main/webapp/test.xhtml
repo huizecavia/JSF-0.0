@@ -9,7 +9,7 @@
 <h:body>
     <h1>Test</h1>
     <h:form>
-        <h:inputText value="#{bean.text}" />
+        <h:inputText value="#{bean.text}" converter="jakarta.faces.Integer" />
         <h:inputSecret value="#{bean.password}" />
         <h:inputTextarea value="#{bean.message}" />
         <h:inputHidden value="#{bean.hidden}" />

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:f="jakarta.faces.core"
+      xmlns:h="jakarta.faces.html"
+>
+<h:head>
+    <title>Conversion</title>
+</h:head>
+<h:body>
+    <h1>Conversion - alleen numerieke invoer</h1>
+    <h:form>
+        <h:inputText value="#{conversion.text}" converter="jakarta.faces.Integer" />
+        <h:commandButton value="Submit" action="#{conversion.submit}" />
+    </h:form>
+
+    <div>#{conversion.text}</div>
+</h:body>
+</html>
