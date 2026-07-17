@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:f="jakarta.faces.core"
+      xmlns:h="jakarta.faces.html"
+>
+<h:head>
+    <title>Test</title>
+</h:head>
+<h:body>
+    <h1>Test</h1>
+    <h:form>
+        <h:inputText value="#{bean.text}" />
+        <h:inputSecret value="#{bean.password}" />
+        <h:inputTextarea value="#{bean.message}" />
+        <h:inputHidden value="#{bean.hidden}" />
+        <h:commandButton value="Submit" action="#{bean.submit}" />
+    </h:form>
+    <h:form id="form" enctype="multipart/form-data">
+        <h:inputFile id="file" value="#{bean.file}" />
+        <h:commandButton id="submit" value="Submit"
+                         action="#{bean.submit2}" />
+    </h:form>
+
+</h:body>
+</html>
