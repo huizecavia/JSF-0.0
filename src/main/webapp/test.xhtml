@@ -15,11 +15,28 @@
         <h:inputHidden value="#{bean.hidden}" />
         <h:commandButton value="Submit" action="#{bean.submit}" />
     </h:form>
-    <h:form id="form" enctype="multipart/form-data">
+    <h:form id="form2" enctype="multipart/form-data">
         <h:inputFile id="file" value="#{bean.file}" />
         <h:commandButton id="submit" value="Submit"
                          action="#{bean.submit2}" />
     </h:form>
 
+    <h:form id="form3">
+        <h:selectBooleanCheckbox id="checked" value="#{bean.checked}" />
+        <h:selectOneMenu id="oneMenu" value="#{bean.oneMenu}">
+            <f:selectItems value="#{bean.availableItems}" />
+        </h:selectOneMenu>
+        <h:selectOneRadio id="oneRadio" value="#{bean.oneRadio}">
+            <f:selectItems value="#{bean.availableItems}" />
+        </h:selectOneRadio>
+        <h:selectManyListbox id="manyListbox" value="#{bean.manyListbox}">
+            <f:selectItems value="#{bean.availableItems}" />
+        </h:selectManyListbox>
+        <h:selectManyCheckbox id="manyCheckbox" value="#{bean.manyCheckbox}">
+            <f:selectItems value="#{bean.availableItems}" />
+        </h:selectManyCheckbox>
+        <h:commandButton id="submit" value="Submit3"
+                         action="#{bean.submit3}" />
+    </h:form>
 </h:body>
 </html>
