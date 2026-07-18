@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:f="jakarta.faces.core"
+      xmlns:h="jakarta.faces.html"
+>
+<h:head>
+    <title>Validate</title>
+</h:head>
+<h:body>
+    <h1>Validate</h1>
+    <h:form id="form">
+        <h:inputText value="#{validate.quantity}">
+            <f:validateLongRange minimum="1" maximum="10" />
+        </h:inputText>
+        <h:inputText value="#{validate.someStringOrInteger}" maxlength="3">
+            <f:validateLength minimum="3" maximum="3" />
+        </h:inputText>
+        <h:inputText value="#{validate.someInteger}" maxlength="3">
+            <f:validateLongRange minimum="100" maximum="999" />
+        </h:inputText>
+        <h:inputText value="#{validate.email}"
+                     validator="project.UniqueEmailValidator">
+        </h:inputText>
+        <h:commandButton value="Submit" action="#{validate.submit}" />
+    </h:form>
+</h:body>
+</html>
