@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"
+      xmlns:f="jakarta.faces.core"
+      xmlns:h="jakarta.faces.html"
+>
+<h:head>
+    <title>Gedateerd</title>
+</h:head>
+<h:body>
+    <h1>Gedateerd</h1>
+    <h:form id="form">
+        <h:inputText id="localDate" type="date" value="#{gedateerd.localDate}">
+            <f:convertDateTime type="localDate" pattern="yyyy-MM-dd" />
+        </h:inputText>
+        <h:inputText id="localTime" type="time" value="#{gedateerd.localTime}">
+            <f:convertDateTime type="localTime" pattern="HH:mm" />
+        </h:inputText>
+        <h:inputText id="localDateTime" type="datetime-local"
+                     value="#{gedateerd.localDateTime}">
+            <f:convertDateTime type="localDateTime"
+                               pattern="yyyy-MM-dd'T'HH:mm">
+            </f:convertDateTime>
+        </h:inputText>
+        <h:commandButton value="submit" action="#{gedateerd.submit}" />
+        <h:messages showSummary="false" showDetail="true"/>
+    </h:form>
+</h:body>
+</html>
